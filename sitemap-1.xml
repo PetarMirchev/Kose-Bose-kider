@@ -1,0 +1,174 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  sitemap-1.xml – обновена карта на сайта kose-bose.eu (2026-12-01)
+
+  Какво е променено спрямо sitemap.xml:
+  1. lastmod на всички страници е обновен на 2026-12-01 (датата на редизайна).
+     В стария файл датите бяха от 2023-12-28 / 2024-01-02.
+  2. Премахнат е https://kose-bose.eu/index.html – това е същата страница като
+     https://kose-bose.eu/ и canonical тагът ѝ сочи към "/". Два адреса за една
+     страница в sitemap-а се броят за дублирано съдържание.
+  3. Добавени са снимките на всяка страница (<image:image>, стандартът на Google
+     за снимки в sitemap). Така снимките от галерията и услугите могат да се
+     показват в Google Images. Изброени са само снимките, които реално са на
+     съответната страница. Контакти няма снимки.
+  4. Не са включени: 404.html (страница за грешка, noindex) и *-old.html
+     (резервни копия – не трябва да се качват на сървъра).
+  5. Подредбата на страниците е като в менюто.
+
+  Нищо в оригиналния sitemap.xml не е пипано.
+-->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+
+  <!-- Начало (новият index.html) -->
+  <url>
+    <loc>https://kose-bose.eu/</loc>
+    <lastmod>2026-12-01</lastmod>
+    <image:image>
+      <image:loc>https://kose-bose.eu/img/carousel-1.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://kose-bose.eu/img/carousel-3.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://kose-bose.eu/img/about-6.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://kose-bose.eu/img/about-2.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://kose-bose.eu/img/about-5.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://kose-bose.eu/img/birthday-partie-1.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://kose-bose.eu/img/party-kids-1.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://kose-bose.eu/img/Santa%20Claus.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://kose-bose.eu/img/polar%20bear.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://kose-bose.eu/img/kid-hotel-1.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://kose-bose.eu/img/Mascot-Costume-1.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://kose-bose.eu/img/IMG-Pinata.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://kose-bose.eu/img/IMG-Decoration.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://kose-bose.eu/img/catering-1.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://kose-bose.eu/img/Magician-with-a-wand.jpg</image:loc>
+    </image:image>
+  </url>
+
+  <!-- За нас -->
+  <url>
+    <loc>https://kose-bose.eu/about.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <image:image>
+      <image:loc>https://kose-bose.eu/img/classes-3.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://kose-bose.eu/img/about-3.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://kose-bose.eu/img/about-4.jpg</image:loc>
+    </image:image>
+  </url>
+
+  <!-- Услуги -->
+  <url>
+    <loc>https://kose-bose.eu/services.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <image:image>
+      <image:loc>https://kose-bose.eu/img/Santa%20Claus.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://kose-bose.eu/img/polar%20bear.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://kose-bose.eu/img/kid-hotel-1.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://kose-bose.eu/img/IMG-Pinata.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://kose-bose.eu/img/FacePainting.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://kose-bose.eu/img/Mascot-Costume-1.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://kose-bose.eu/img/IMG-Decoration.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://kose-bose.eu/img/catering-1.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://kose-bose.eu/img/Magician-with-a-wand.jpg</image:loc>
+    </image:image>
+  </url>
+
+  <!-- Галерия: 13-те снимки в пълен размер -->
+  <url>
+    <loc>https://kose-bose.eu/gallery.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <image:image>
+      <image:loc>https://kose-bose.eu/img/gallery-2.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://kose-bose.eu/img/gallery-3.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://kose-bose.eu/img/gallery-4.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://kose-bose.eu/img/gallery-7.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://kose-bose.eu/img/gallery-8.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://kose-bose.eu/img/gallery-11.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://kose-bose.eu/img/gallery-14.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://kose-bose.eu/img/gallery-16.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://kose-bose.eu/img/gallery-17.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://kose-bose.eu/img/gallery-18.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://kose-bose.eu/img/gallery-19.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://kose-bose.eu/img/gallery-20.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://kose-bose.eu/img/gallery-21.jpg</image:loc>
+    </image:image>
+  </url>
+
+  <!-- Контакти -->
+  <url>
+    <loc>https://kose-bose.eu/contact.html</loc>
+    <lastmod>2026-12-01</lastmod>
+  </url>
+
+</urlset>

@@ -3,302 +3,522 @@
 
 <head>
     <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Галерия | ПАРТИ АГЕНЦИЯ КОСЕ БОСЕ</title>
-    <meta content="width=device-width, initial-scale=1.0" name="viewport">
     <meta name="description" content="Галерия, Снимки от Събития с DJ, Украса, Кетъринг, Маскот Костюм, Фокусник, торта и Още.">
-    <meta name="keywords" >
-    <!-- <meta name="keywords" content="Галерия, Снимки, парти агенция Косе Босе, избрани моменти, парти, торта, свещи" > -->
-    <!-- <meta name="language" content="bulgarian"> -->
-    
+    <meta name="theme-color" content="#103741">
+
+    <!-- Open Graph -->
     <meta property="og:locale" content="bg_BG">
     <meta property="og:type" content="website">
     <meta property="og:title" content="Галерия | ПАРТИ АГЕНЦИЯ КОСЕ БОСЕ">
-    <!-- <meta property="og:url" content="https://kose-bose.com/gallery"> -->
+    <meta property="og:url" content="https://kose-bose.eu/gallery.html">
     <meta property="og:site_name" content="ПАРТИ АГЕНЦИЯ КОСЕ БОСЕ">
     <meta property="og:description" content="Галерия, Снимки от Събития с DJ, Украса, Кетъринг, Маскот Костюм, Фокусник, торта и Още.">
+    <meta property="og:image" content="https://kose-bose.eu/img/gallery-16.jpg">
+    <meta property="og:image:width" content="1842">
+    <meta property="og:image:height" content="2644">
 
+    <!-- Canonical: the redesign represents the Gallery page -->
+    <link rel="canonical" href="https://kose-bose.eu/gallery.html">
 
     <!-- Favicon -->
-    <!-- <link href="img/favicon.ico" rel="icon"> -->
     <link type="image/png" sizes="16x16" rel="icon" href="icons8-party-16.png">
+    <link type="image/png" sizes="32x32" rel="icon" href="icons8-party-32.png">
+    <link rel="apple-touch-icon" href="icons8-party-96.png">
 
-
-    <!-- Google Web Fonts -->
+    <!-- Google Web Fonts (both families include Cyrillic) -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;600&family=Inter:wght@600&family=Lobster+Two:wght@700&display=swap" rel="stylesheet">
-    
-    <!-- Icon Font Stylesheet -->
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&family=Unbounded:wght@500;700&display=swap" rel="stylesheet">
+
+    <!-- Icon font (same version the site already uses) -->
     <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.10.0/css/all.min.css" rel="stylesheet">
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.4.1/font/bootstrap-icons.css" rel="stylesheet">
 
-    <!-- Libraries Stylesheet -->
-    <link href="lib/animate/animate.min.css" rel="stylesheet">
-    <link href="lib/owlcarousel/assets/owl.carousel.min.css" rel="stylesheet">
+    <!-- Page-specific styles -->
+    <link href="gallery-v1.css" rel="stylesheet">
 
-    <!-- Customized Bootstrap Stylesheet -->
-    <link href="css/bootstrap.min.css" rel="stylesheet">
-
-    <!-- Template Stylesheet -->
-    <link href="css/style.css" rel="stylesheet">
-
-
-    <!-- My Gallery Stylesheet -->
-    <link href="css/gallery.css" rel="stylesheet">
-
-    <!-- My Carousel Stylesheet -->
-    <link href="css/footer.css" rel="stylesheet">
-  
+    <!-- Structured data (JSON-LD) -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "ImageGallery",
+          "@id": "https://kose-bose.eu/gallery.html#webpage",
+          "url": "https://kose-bose.eu/gallery.html",
+          "name": "Галерия | ПАРТИ АГЕНЦИЯ КОСЕ БОСЕ",
+          "description": "Галерия със снимки от събития на Парти Агенция „Косе Босе“ – аниматори, маскот костюми, фокусник, украса, торти и още.",
+          "inLanguage": "bg-BG",
+          "isPartOf": {
+            "@id": "https://kose-bose.eu/#website"
+          },
+          "about": {
+            "@id": "https://kose-bose.eu/#business"
+          },
+          "breadcrumb": {
+            "@id": "https://kose-bose.eu/gallery.html#breadcrumb"
+          },
+          "primaryImageOfPage": {
+            "@type": "ImageObject",
+            "url": "https://kose-bose.eu/img/gallery-2.jpg",
+            "width": 922,
+            "height": 1696
+          },
+          "associatedMedia": [
+            {
+              "@type": "ImageObject",
+              "contentUrl": "https://kose-bose.eu/img/gallery-2.jpg",
+              "thumbnailUrl": "https://kose-bose.eu/img/gallery-v1/gallery-2-480.jpg",
+              "caption": "Деца празнуват рожден ден с аниматор в костюм на Пепа Пиг и розова украса",
+              "width": 922,
+              "height": 1696,
+              "creditText": "Парти Агенция „Косе Босе“",
+              "copyrightHolder": {
+                "@id": "https://kose-bose.eu/#business"
+              }
+            },
+            {
+              "@type": "ImageObject",
+              "contentUrl": "https://kose-bose.eu/img/gallery-3.jpg",
+              "thumbnailUrl": "https://kose-bose.eu/img/gallery-v1/gallery-3-480.jpg",
+              "caption": "Голяма група деца около празнична маса с торта и украса от сини и бели балони",
+              "width": 720,
+              "height": 870,
+              "creditText": "Парти Агенция „Косе Босе“",
+              "copyrightHolder": {
+                "@id": "https://kose-bose.eu/#business"
+              }
+            },
+            {
+              "@type": "ImageObject",
+              "contentUrl": "https://kose-bose.eu/img/gallery-4.jpg",
+              "thumbnailUrl": "https://kose-bose.eu/img/gallery-v1/gallery-4-480.jpg",
+              "caption": "Аниматор в костюм на Спайдърмен с деца на празничната маса",
+              "width": 848,
+              "height": 1883,
+              "creditText": "Парти Агенция „Косе Босе“",
+              "copyrightHolder": {
+                "@id": "https://kose-bose.eu/#business"
+              }
+            },
+            {
+              "@type": "ImageObject",
+              "contentUrl": "https://kose-bose.eu/img/gallery-7.jpg",
+              "thumbnailUrl": "https://kose-bose.eu/img/gallery-v1/gallery-7-480.jpg",
+              "caption": "Аниматор в костюм на Мики Маус с деца на парти",
+              "width": 581,
+              "height": 1033,
+              "creditText": "Парти Агенция „Косе Босе“",
+              "copyrightHolder": {
+                "@id": "https://kose-bose.eu/#business"
+              }
+            },
+            {
+              "@type": "ImageObject",
+              "contentUrl": "https://kose-bose.eu/img/gallery-8.jpg",
+              "thumbnailUrl": "https://kose-bose.eu/img/gallery-v1/gallery-8-480.jpg",
+              "caption": "Аниматорка в червена рокля и момичета показват сърца с ръце до торта с панда",
+              "width": 904,
+              "height": 1592,
+              "creditText": "Парти Агенция „Косе Босе“",
+              "copyrightHolder": {
+                "@id": "https://kose-bose.eu/#business"
+              }
+            },
+            {
+              "@type": "ImageObject",
+              "contentUrl": "https://kose-bose.eu/img/gallery-11.jpg",
+              "thumbnailUrl": "https://kose-bose.eu/img/gallery-v1/gallery-11-480.jpg",
+              "caption": "Фокусник поздравява момче по време на представление на открито",
+              "width": 802,
+              "height": 1351,
+              "creditText": "Парти Агенция „Косе Босе“",
+              "copyrightHolder": {
+                "@id": "https://kose-bose.eu/#business"
+              }
+            },
+            {
+              "@type": "ImageObject",
+              "contentUrl": "https://kose-bose.eu/img/gallery-14.jpg",
+              "thumbnailUrl": "https://kose-bose.eu/img/gallery-v1/gallery-14-480.jpg",
+              "caption": "Момиченце позира с маскот Пепа Пиг до балон с цифра 6",
+              "width": 922,
+              "height": 2048,
+              "creditText": "Парти Агенция „Косе Босе“",
+              "copyrightHolder": {
+                "@id": "https://kose-bose.eu/#business"
+              }
+            },
+            {
+              "@type": "ImageObject",
+              "contentUrl": "https://kose-bose.eu/img/gallery-16.jpg",
+              "thumbnailUrl": "https://kose-bose.eu/img/gallery-v1/gallery-16-480.jpg",
+              "caption": "Маскот Маршал от Пес Патрул поздравява рожденика до торта и украса с балони",
+              "width": 1842,
+              "height": 2644,
+              "creditText": "Парти Агенция „Косе Босе“",
+              "copyrightHolder": {
+                "@id": "https://kose-bose.eu/#business"
+              }
+            },
+            {
+              "@type": "ImageObject",
+              "contentUrl": "https://kose-bose.eu/img/gallery-17.jpg",
+              "thumbnailUrl": "https://kose-bose.eu/img/gallery-v1/gallery-17-480.jpg",
+              "caption": "Елза и деца седят на цветно платнище на поляната",
+              "width": 1842,
+              "height": 2345,
+              "creditText": "Парти Агенция „Косе Босе“",
+              "copyrightHolder": {
+                "@id": "https://kose-bose.eu/#business"
+              }
+            },
+            {
+              "@type": "ImageObject",
+              "contentUrl": "https://kose-bose.eu/img/gallery-18.jpg",
+              "thumbnailUrl": "https://kose-bose.eu/img/gallery-v1/gallery-18-480.jpg",
+              "caption": "Маскот Маршал играе с деца на открито",
+              "width": 1842,
+              "height": 3784,
+              "creditText": "Парти Агенция „Косе Босе“",
+              "copyrightHolder": {
+                "@id": "https://kose-bose.eu/#business"
+              }
+            },
+            {
+              "@type": "ImageObject",
+              "contentUrl": "https://kose-bose.eu/img/gallery-19.jpg",
+              "thumbnailUrl": "https://kose-bose.eu/img/gallery-v1/gallery-19-480.jpg",
+              "caption": "Аниматор в костюм на Калинката с цветна пинята",
+              "width": 1578,
+              "height": 2956,
+              "creditText": "Парти Агенция „Косе Босе“",
+              "copyrightHolder": {
+                "@id": "https://kose-bose.eu/#business"
+              }
+            },
+            {
+              "@type": "ImageObject",
+              "contentUrl": "https://kose-bose.eu/img/gallery-20.jpg",
+              "thumbnailUrl": "https://kose-bose.eu/img/gallery-v1/gallery-20-480.jpg",
+              "caption": "Маскот Соник и деца с балони на двора",
+              "width": 1842,
+              "height": 2884,
+              "creditText": "Парти Агенция „Косе Босе“",
+              "copyrightHolder": {
+                "@id": "https://kose-bose.eu/#business"
+              }
+            },
+            {
+              "@type": "ImageObject",
+              "contentUrl": "https://kose-bose.eu/img/gallery-21.jpg",
+              "thumbnailUrl": "https://kose-bose.eu/img/gallery-v1/gallery-21-480.jpg",
+              "caption": "Маскот Соник поздравява момче на парти на открито",
+              "width": 1842,
+              "height": 2572,
+              "creditText": "Парти Агенция „Косе Босе“",
+              "copyrightHolder": {
+                "@id": "https://kose-bose.eu/#business"
+              }
+            }
+          ]
+        },
+        {
+          "@type": "BreadcrumbList",
+          "@id": "https://kose-bose.eu/gallery.html#breadcrumb",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Начало",
+              "item": "https://kose-bose.eu/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Галерия",
+              "item": "https://kose-bose.eu/gallery.html"
+            }
+          ]
+        },
+        {
+          "@type": "LocalBusiness",
+          "@id": "https://kose-bose.eu/#business",
+          "name": "Парти Агенция „Косе Босе“",
+          "alternateName": [
+            "Косе Босе",
+            "Kose Bose",
+            "Party Agency Kose Bose"
+          ],
+          "url": "https://kose-bose.eu/",
+          "image": "https://kose-bose.eu/img/carousel-3.jpg",
+          "telephone": "+359884453296",
+          "email": "kose_bose_2021@abv.bg",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "кв. Кършияка, ул. Иван Рилски 54",
+            "addressLocality": "Пловдив",
+            "addressRegion": "Пловдив",
+            "addressCountry": "BG"
+          },
+          "areaServed": [
+            {
+              "@type": "City",
+              "name": "Пловдив"
+            },
+            {
+              "@type": "City",
+              "name": "Кърджали"
+            },
+            {
+              "@type": "City",
+              "name": "Стара Загора"
+            },
+            {
+              "@type": "City",
+              "name": "Свиленград"
+            },
+            {
+              "@type": "City",
+              "name": "Харманли"
+            },
+            {
+              "@type": "City",
+              "name": "Момчилград"
+            },
+            {
+              "@type": "City",
+              "name": "Димитровград"
+            },
+            {
+              "@type": "City",
+              "name": "Хасково"
+            }
+          ],
+          "sameAs": [
+            "https://www.facebook.com/partykosebose"
+          ]
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://kose-bose.eu/#website",
+          "url": "https://kose-bose.eu/",
+          "name": "ПАРТИ АГЕНЦИЯ КОСЕ БОСЕ",
+          "inLanguage": "bg-BG",
+          "publisher": {
+            "@id": "https://kose-bose.eu/#business"
+          }
+        }
+      ]
+    }
+    </script>
 </head>
 
-<body>
-    <div class="container-xxl bg-white p-0">
-        <!-- Spinner Start -->
-        <div id="spinner" class="show bg-white position-fixed translate-middle w-100 vh-100 top-50 start-50 d-flex align-items-center justify-content-center">
-            <div class="spinner-border text-primary" style="width: 3rem; height: 3rem;" role="status">
-                <span class="sr-only">Loading...</span>
-            </div>
-        </div>
-        <!-- Spinner End -->
+<body class="kb-v1">
+    <a class="kb-skip" href="#kb-main">Към съдържанието</a>
 
-
-        <!-- Navbar Start -->
-        <nav class="navbar navbar-expand-lg bg-white navbar-light px-4 px-lg-5 py-lg-0">
-            <a href="/" class="navbar-brand">
-                <h1 class="m-0 text-primary">Парти Агенция "Косе Босе"</h1>
+    <!-- Header -->
+    <header class="kb-header" data-kb-header>
+        <div class="kb-wrap kb-header__inner">
+            <a href="/" class="kb-brand" aria-label="Парти Агенция „Косе Босе“ – начало">
+                <span class="kb-brand__name">Косе Босе</span>
+                <span class="kb-brand__tag">Парти агенция</span>
             </a>
-            <button type="button" class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#navbarCollapse">
-                <span class="navbar-toggler-icon"></span>
+
+            <button type="button" class="kb-menu-btn" aria-controls="kb-nav" aria-expanded="false" data-kb-menu-btn>
+                <span class="kb-menu-btn__bars" aria-hidden="true"></span>
+                <span class="kb-sr">Меню</span>
             </button>
-            <div class="collapse navbar-collapse" id="navbarCollapse">
-                <div class="navbar-nav mx-auto">
-                    <a href="/" class="nav-item nav-link">НАЧАЛО</a>
-                    <a href="about.html" class="nav-item nav-link">ЗА НАС</a>
-                    <a href="services.html" class="nav-item nav-link">УСЛУГИ</a>
-                    <a href="gallery.html" class="nav-item nav-link active">ГАЛЕРИЯ</a>
-                    <a href="contact.html" class="nav-item nav-link">КОНТАКТИ</a>
-                    <!-- <div class="nav-item dropdown">
-                        <a href="#" class="nav-link dropdown-toggle" data-bs-toggle="dropdown">Pages</a>
-                        <div class="dropdown-menu rounded-0 rounded-bottom border-0 shadow-sm m-0">
-                            <a href="404.html" class="dropdown-item">404 Error</a>
-                        </div>
-                    </div> -->
-                </div>
-                <!-- <a href="" class="btn btn-primary rounded-pill px-3 d-none d-lg-block">Join Us<i class="fa fa-arrow-right ms-3"></i></a> -->
-            </div>
-        </nav>
-        <!-- Navbar End -->
 
-
-        <main>
-
-        <!-- Page Header End -->
-        <div class="container-xxl py-5 page-header position-relative mb-5">
-            <div class="container py-5">
-                <h1 class="display-2 text-white animated slideInDown mb-4">Галерия</h1>
-            </div>
+            <nav class="kb-nav" id="kb-nav" aria-label="Основно меню" data-kb-nav>
+                <ul class="kb-nav__list">
+                    <li><a href="/" class="kb-nav__link">Начало</a></li>
+                    <li><a href="about.html" class="kb-nav__link">За нас</a></li>
+                    <li><a href="services.html" class="kb-nav__link">Услуги</a></li>
+                    <li><a href="gallery.html" class="kb-nav__link" aria-current="page">Галерия</a></li>
+                    <li><a href="contact.html" class="kb-nav__link">Контакти</a></li>
+                </ul>
+                <a href="tel:+359884453296" class="kb-btn kb-btn--coral kb-nav__call">
+                    <i class="fa fa-phone-alt" aria-hidden="true"></i>088 445 3296
+                </a>
+            </nav>
         </div>
-        <!-- Page Header End -->
+    </header>
 
+    <main id="kb-main">
 
+        <!-- Page hero -->
+        <section class="kb-phero" aria-labelledby="kb-page-title">
+            <div class="kb-bunting" aria-hidden="true"></div>
+            <div class="kb-wrap kb-phero__inner">
+                <nav class="kb-crumbs" aria-label="Навигационна пътека">
+                    <ol>
+                        <li><a href="/">Начало</a></li>
+                        <li aria-current="page">Галерия</li>
+                    </ol>
+                </nav>
+                <h1 class="kb-phero__title" id="kb-page-title">Галерия</h1>
+                <p class="kb-phero__lead">Открийте незабравими подбрани моменти и акценти от събитията в нашата Галерия.</p>
+                <p class="kb-phero__hint"><i class="fa fa-expand" aria-hidden="true"></i>Натиснете снимка, за да я разгледате в цял размер.</p>
+            </div>
+        </section>
 
-        <!-- Photos Start -->
+        <!-- Photo wall -->
+        <section class="kb-section kb-gallery" aria-labelledby="kb-gallery-title">
+            <div class="kb-wrap">
+                <h2 class="kb-sr" id="kb-gallery-title">Снимки от наши събития</h2>
+                <ul class="kb-photos" data-kb-gallery>
+                    <li class="kb-photo">
+                        <a class="kb-photo__link" href="img/gallery-2.jpg" data-kb-gallery-item data-full-width="922" data-full-height="1696">
+                            <img src="img/gallery-v1/gallery-2-480.jpg" width="480" height="883" alt="Деца празнуват рожден ден с аниматор в костюм на Пепа Пиг и розова украса" decoding="async">
+                        </a>
+                    </li>
+                    <li class="kb-photo">
+                        <a class="kb-photo__link" href="img/gallery-3.jpg" data-kb-gallery-item data-full-width="720" data-full-height="870">
+                            <img src="img/gallery-v1/gallery-3-480.jpg" width="480" height="580" alt="Голяма група деца около празнична маса с торта и украса от сини и бели балони" decoding="async">
+                        </a>
+                    </li>
+                    <li class="kb-photo">
+                        <a class="kb-photo__link" href="img/gallery-4.jpg" data-kb-gallery-item data-full-width="848" data-full-height="1883">
+                            <img src="img/gallery-v1/gallery-4-480.jpg" width="480" height="1066" alt="Аниматор в костюм на Спайдърмен с деца на празничната маса" decoding="async">
+                        </a>
+                    </li>
+                    <li class="kb-photo">
+                        <a class="kb-photo__link" href="img/gallery-7.jpg" data-kb-gallery-item data-full-width="581" data-full-height="1033">
+                            <img src="img/gallery-v1/gallery-7-480.jpg" width="480" height="853" alt="Аниматор в костюм на Мики Маус с деца на парти" loading="lazy" decoding="async">
+                        </a>
+                    </li>
+                    <li class="kb-photo">
+                        <a class="kb-photo__link" href="img/gallery-8.jpg" data-kb-gallery-item data-full-width="904" data-full-height="1592">
+                            <img src="img/gallery-v1/gallery-8-480.jpg" width="480" height="845" alt="Аниматорка в червена рокля и момичета показват сърца с ръце до торта с панда" loading="lazy" decoding="async">
+                        </a>
+                    </li>
+                    <li class="kb-photo">
+                        <a class="kb-photo__link" href="img/gallery-11.jpg" data-kb-gallery-item data-full-width="802" data-full-height="1351">
+                            <img src="img/gallery-v1/gallery-11-480.jpg" width="480" height="809" alt="Фокусник поздравява момче по време на представление на открито" loading="lazy" decoding="async">
+                        </a>
+                    </li>
+                    <li class="kb-photo">
+                        <a class="kb-photo__link" href="img/gallery-14.jpg" data-kb-gallery-item data-full-width="922" data-full-height="2048">
+                            <img src="img/gallery-v1/gallery-14-480.jpg" width="480" height="1066" alt="Момиченце позира с маскот Пепа Пиг до балон с цифра 6" loading="lazy" decoding="async">
+                        </a>
+                    </li>
+                    <li class="kb-photo">
+                        <a class="kb-photo__link" href="img/gallery-16.jpg" data-kb-gallery-item data-full-width="1842" data-full-height="2644">
+                            <img src="img/gallery-v1/gallery-16-480.jpg" width="480" height="689" alt="Маскот Маршал от Пес Патрул поздравява рожденика до торта и украса с балони" loading="lazy" decoding="async">
+                        </a>
+                    </li>
+                    <li class="kb-photo">
+                        <a class="kb-photo__link" href="img/gallery-17.jpg" data-kb-gallery-item data-full-width="1842" data-full-height="2345">
+                            <img src="img/gallery-v1/gallery-17-480.jpg" width="480" height="611" alt="Елза и деца седят на цветно платнище на поляната" loading="lazy" decoding="async">
+                        </a>
+                    </li>
+                    <li class="kb-photo">
+                        <a class="kb-photo__link" href="img/gallery-18.jpg" data-kb-gallery-item data-full-width="1842" data-full-height="3784">
+                            <img src="img/gallery-v1/gallery-18-480.jpg" width="480" height="986" alt="Маскот Маршал играе с деца на открито" loading="lazy" decoding="async">
+                        </a>
+                    </li>
+                    <li class="kb-photo">
+                        <a class="kb-photo__link" href="img/gallery-19.jpg" data-kb-gallery-item data-full-width="1578" data-full-height="2956">
+                            <img src="img/gallery-v1/gallery-19-480.jpg" width="480" height="899" alt="Аниматор в костюм на Калинката с цветна пинята" loading="lazy" decoding="async">
+                        </a>
+                    </li>
+                    <li class="kb-photo">
+                        <a class="kb-photo__link" href="img/gallery-20.jpg" data-kb-gallery-item data-full-width="1842" data-full-height="2884">
+                            <img src="img/gallery-v1/gallery-20-480.jpg" width="480" height="752" alt="Маскот Соник и деца с балони на двора" loading="lazy" decoding="async">
+                        </a>
+                    </li>
+                    <li class="kb-photo">
+                        <a class="kb-photo__link" href="img/gallery-21.jpg" data-kb-gallery-item data-full-width="1842" data-full-height="2572">
+                            <img src="img/gallery-v1/gallery-21-480.jpg" width="480" height="670" alt="Маскот Соник поздравява момче на парти на открито" loading="lazy" decoding="async">
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </section>
 
-        <!-- Modal-Image full screen! -->
-        <div class="full-img" id="fullImgBox">
-            <img src="img/classes-1.jpg" alt="Gallery Full Image" id="fullImg">
-            <span onclick="closeFullImgScreen()">X</span>
-        </div>  
-
-        <!--Images Gallery -->
-        <div class="container-xxl py-5">
-            <div class="container">
-                <div class="text-center mx-auto mb-5 wow fadeInUp" data-wow-delay="0.1s" style="max-width: 600px;">
-                    <h1 class="mb-3">Открийте незабравими подбрани моменти и акценти от събитията в нашата Галерия.</h1>
-                    <!-- <p> </p> -->
-                </div>
-                <div class="row g-4">
-                    <div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay="0.1s">
-                        <div class="classes-item" id="images-hover-effect">
-                            <div class="bg-light rounded-circle w-75 mx-auto p-3">
-                                <img class="img-fluid img-thumbnail" src="img/gallery-2.jpg" alt="Gallery - Event Highlights and Magical Moments 1" onclick="openFullImgScreen(this.src)">
-                            </div>                    
-                        </div>
-                    </div>
-
-                    <div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay="0.3s">
-                        <div class="classes-item" id="images-hover-effect">
-                            <div class="bg-light rounded-circle w-75 mx-auto p-3">
-                                <img class="img-fluid img-thumbnail" src="img/gallery-3.jpg" alt="Gallery - Event Highlights and Magical Moments 2" onclick="openFullImgScreen(this.src)">
-                            </div>                            
-                        </div>
-                    </div>
-
-                    <div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay="0.5s">
-                        <div class="classes-item" id="images-hover-effect">
-                            <div class="bg-light rounded-circle w-75 mx-auto p-3">
-                                <img class="img-fluid img-thumbnail" src="img/gallery-4.jpg" alt="Gallery - Event Highlights and Magical Moments 3" onclick="openFullImgScreen(this.src)">
-                            </div>                            
-                        </div>
-                    </div>
-
-                    <div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay="0.1s">
-                        <div class="classes-item" id="images-hover-effect">
-                            <div class="bg-light rounded-circle w-75 mx-auto p-3">
-                                <img class="img-fluid img-thumbnail" src="img/gallery-7.jpg" alt="Gallery - Event Highlights and Magical Moments 4" onclick="openFullImgScreen(this.src)">
-                            </div>                            
-                        </div>
-                    </div>
-
-                    <div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay="0.3s">
-                        <div class="classes-item" id="images-hover-effect">
-                            <div class="bg-light rounded-circle w-75 mx-auto p-3">
-                                <img class="img-fluid img-thumbnail" src="img/gallery-8.jpg" alt="Gallery - Event Highlights and Magical Moments 5" onclick="openFullImgScreen(this.src)">
-                            </div>                        
-                        </div>
-                    </div>
-
-                    <div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay="0.3s">
-                        <div class="classes-item" id="images-hover-effect">
-                            <div class="bg-light rounded-circle w-75 mx-auto p-3">
-                                <img class="img-fluid img-thumbnail" src="img/gallery-11.jpg" alt="Gallery - Event Highlights and Magical Moments 6" onclick="openFullImgScreen(this.src)">
-                            </div>                        
-                        </div>
-                    </div>
-
-                    <div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay="0.3s">
-                        <div class="classes-item" id="images-hover-effect">
-                            <div class="bg-light rounded-circle w-75 mx-auto p-3">
-                                <img class="img-fluid img-thumbnail" src="img/gallery-14.jpg" alt="Gallery - Event Highlights and Magical Moments 7" onclick="openFullImgScreen(this.src)">
-                            </div>                        
-                        </div>
-                    </div>
-
-                    <div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay="0.3s">
-                        <div class="classes-item" id="images-hover-effect">
-                            <div class="bg-light rounded-circle w-75 mx-auto p-3">
-                                <img class="img-fluid img-thumbnail" src="img/gallery-16.jpg" alt="Gallery - Event Highlights and Magical Moments 8" onclick="openFullImgScreen(this.src)">
-                            </div>                        
-                        </div>
-                    </div>
-
-                    <div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay="0.3s">
-                        <div class="classes-item" id="images-hover-effect">
-                            <div class="bg-light rounded-circle w-75 mx-auto p-3">
-                                <img class="img-fluid img-thumbnail" src="img/gallery-17.jpg" alt="Gallery - Event Highlights and Magical Moments 9" onclick="openFullImgScreen(this.src)">
-                            </div>                        
-                        </div>
-                    </div>
-
-                    <div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay="0.3s">
-                        <div class="classes-item" id="images-hover-effect">
-                            <div class="bg-light rounded-circle w-75 mx-auto p-3">
-                                <img class="img-fluid img-thumbnail" src="img/gallery-18.jpg" alt="Gallery - Event Highlights and Magical Moments 9" onclick="openFullImgScreen(this.src)">
-                            </div>                        
-                        </div>
-                    </div>
-
-                    <div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay="0.3s">
-                        <div class="classes-item" id="images-hover-effect">
-                            <div class="bg-light rounded-circle w-75 mx-auto p-3">
-                                <img class="img-fluid img-thumbnail" src="img/gallery-19.jpg" alt="Gallery - Event Highlights and Magical Moments 9" onclick="openFullImgScreen(this.src)">
-                            </div>                        
-                        </div>
-                    </div>
-
-                    <div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay="0.3s">
-                        <div class="classes-item" id="images-hover-effect">
-                            <div class="bg-light rounded-circle w-75 mx-auto p-3">
-                                <img class="img-fluid img-thumbnail" src="img/gallery-20.jpg" alt="Gallery - Event Highlights and Magical Moments 9" onclick="openFullImgScreen(this.src)">
-                            </div>                        
-                        </div>
-                    </div>
-
-                    <div class="col-lg-4 col-md-6 wow fadeInUp" data-wow-delay="0.3s">
-                        <div class="classes-item" id="images-hover-effect">
-                            <div class="bg-light rounded-circle w-75 mx-auto p-3">
-                                <img class="img-fluid img-thumbnail" src="img/gallery-21.jpg" alt="Gallery - Event Highlights and Magical Moments 9" onclick="openFullImgScreen(this.src)">
-                            </div>                        
-                        </div>
-                    </div>
-              
+        <!-- Contact call to action -->
+        <section class="kb-contact" aria-labelledby="kb-contact-title">
+            <div class="kb-wrap kb-contact__inner">
+                <h2 class="kb-h2 kb-contact__title" id="kb-contact-title">Свържете се с нас днес, за да започнете да планирате партито на вашите мечти!</h2>
+                <p class="kb-contact__note">Работим на територията на Пловдив, Кърджали, Стара Загора, Свиленград, Харманли, Момчилград, Димитровград и Хасково.</p>
+                <div class="kb-contact__actions">
+                    <a href="tel:+359884453296" class="kb-btn kb-btn--ink kb-btn--lg">
+                        <i class="fa fa-phone-alt" aria-hidden="true"></i>088 445 3296
+                    </a>
+                    <a href="mailto:kose_bose_2021@abv.bg" class="kb-btn kb-btn--outline kb-btn--lg">
+                        <i class="fa fa-envelope" aria-hidden="true"></i>kose_bose_2021@abv.bg
+                    </a>
+                    <a href="https://www.facebook.com/partykosebose" class="kb-btn kb-btn--outline kb-btn--lg" target="_blank" rel="nofollow noopener">
+                        <i class="fab fa-facebook-f" aria-hidden="true"></i>Facebook<span class="kb-sr"> (отваря се в нов прозорец)</span>
+                    </a>
                 </div>
             </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="kb-footer">
+        <div class="kb-wrap kb-footer__grid">
+            <div class="kb-footer__brand">
+                <p class="kb-brand__name kb-brand__name--light">Косе Босе</p>
+                <p class="kb-footer__text">Парти агенция за детски партита, аниматори и празнична организация.</p>
+            </div>
+
+            <div>
+                <h2 class="kb-footer__title">Нашите контакти</h2>
+                <ul class="kb-footer__list">
+                    <li><i class="fa fa-map-marker-alt" aria-hidden="true"></i><span>кв. Кършияка, ул. Иван Рилски 54, Пловдив, България</span></li>
+                    <li><i class="fa fa-phone-alt" aria-hidden="true"></i><a href="tel:+359884453296">088 445 3296</a></li>
+                    <li><i class="fa fa-envelope" aria-hidden="true"></i><a href="mailto:kose_bose_2021@abv.bg">kose_bose_2021@abv.bg</a></li>
+                </ul>
+                <a class="kb-social" href="https://www.facebook.com/partykosebose" target="_blank" rel="nofollow noopener" aria-label="Facebook (отваря се в нов прозорец)"><i class="fab fa-facebook-f" aria-hidden="true"></i></a>
+            </div>
+
+            <nav aria-label="Меню в долната част">
+                <h2 class="kb-footer__title">Страници</h2>
+                <ul class="kb-footer__list kb-footer__list--links">
+                    <li><a href="/">Начало</a></li>
+                    <li><a href="about.html">За нас</a></li>
+                    <li><a href="services.html">Услуги</a></li>
+                    <li><a href="gallery.html" aria-current="page">Галерия</a></li>
+                    <li><a href="contact.html">Контакти</a></li>
+                </ul>
+            </nav>
         </div>
-        <!-- Photos End -->
 
-        </main>
-    
+        <div class="kb-wrap kb-footer__copy">
+            <p>&copy; <a href="/">Косе Босе</a>, All Right Reserved. Created By <a href="https://github.com/PetarMirchev" rel="nofollow">Petar Mirchev</a></p>
+        </div>
+    </footer>
 
-
-
-        <!-- Footer Start -->
-        <footer>
-        <div class="container-fluid bg-dark text-white-50 footer pt-5 mt-5 wow fadeIn" data-wow-delay="0.1s">
-            <div class="container py-5">
-              <div class="row g-5 justify-content-center">
-                <div class="col-lg-12 col-md-6">
-                  <h3 class="text-white mb-4">Нашите Контакти:</h3>
-                  <p class="mb-2"><i class="fa fa-map-marker-alt me-3"></i>кв. Кършияка, ул. Иван Рилски 54, Plovdiv, Bulgaria</p>
-                  <p class="mb-2"><i class="fa fa-phone-alt me-3"></i>088 445 3296</p>
-                  <p class="mb-2"><i class="fa fa-envelope me-3"></i>kose_bose_2021@abv.bg</p>
-                  <div class="d-flex justify-content-center pt-2">
-                    <a class="btn btn-outline-light btn-social" href="https://www.facebook.com/partykosebose" target="_blank" rel="nofollow"><i class="fab fa-facebook-f"></i></a>
-                    <!-- <a class="btn btn-outline-light btn-social" href=""><i class="fab fa-twitter"></i></a>
-                    <a class="btn btn-outline-light btn-social" href=""><i class="fab fa-youtube"></i></a>
-                    <a class="btn btn-outline-light btn-social" href=""><i class="fab fa-linkedin-in"></i></a> -->
-                  </div>
-                </div>
-              </div>
-            </div>
-            <div class="container">
-              <div class="copyright">
-                <div class="row">
-                  <div class="col-md-12 text-center mb-md-0">
-                    &copy; <a class="border-bottom" href="/">Косе Босе</a>, All Right Reserved. 
-                    Created By <a class="border-bottom" href="https://github.com/PetarMirchev" rel="nofollow">Petar Mirchev</a>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-        </footer>
-        <!-- Footer End -->
-
-
-        <!-- Back to Top -->
-        <a href="#" class="btn btn-lg btn-primary btn-lg-square back-to-top"><i class="bi bi-arrow-up"></i></a>
+    <!-- Mobile quick actions -->
+    <div class="kb-quickbar" aria-label="Бърз контакт" role="region">
+        <a href="tel:+359884453296" class="kb-quickbar__btn kb-quickbar__btn--call"><i class="fa fa-phone-alt" aria-hidden="true"></i>Обадете се</a>
+        <a href="mailto:kose_bose_2021@abv.bg" class="kb-quickbar__btn"><i class="fa fa-envelope" aria-hidden="true"></i>Пишете ни</a>
     </div>
 
-    <!-- JavaScript Libraries -->
-    <script src="https://code.jquery.com/jquery-3.4.1.min.js"></script>
-    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.0/dist/js/bootstrap.bundle.min.js"></script>
-    <script src="lib/wow/wow.min.js"></script>
-    <script src="lib/easing/easing.min.js"></script>
-    <script src="lib/waypoints/waypoints.min.js"></script>
-    <script src="lib/owlcarousel/owl.carousel.min.js"></script>
+    <!-- Back to top -->
+    <a href="#kb-main" class="kb-top" data-kb-top aria-label="Нагоре към началото на страницата"><i class="fa fa-arrow-up" aria-hidden="true"></i></a>
 
-    <!-- Template Javascript -->
-    <script src="js/main.js"></script>
+    <!-- Lightbox (replaces the original full-screen image box) -->
+    <dialog class="kb-lightbox" aria-label="Преглед на снимка" data-kb-lightbox>
+        <figure class="kb-lightbox__figure">
+            <img class="kb-lightbox__img" src="data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7" alt="" data-kb-lb-img>
+            <figcaption class="kb-lightbox__caption">
+                <span data-kb-lb-caption></span>
+                <span class="kb-lightbox__count" data-kb-lb-count></span>
+            </figcaption>
+        </figure>
+        <button type="button" class="kb-lightbox__btn kb-lightbox__btn--close" aria-label="Затвори" data-kb-lb-close><i class="fa fa-times" aria-hidden="true"></i></button>
+        <button type="button" class="kb-lightbox__btn kb-lightbox__btn--prev" aria-label="Предишна снимка" data-kb-lb-prev><i class="fa fa-chevron-left" aria-hidden="true"></i></button>
+        <button type="button" class="kb-lightbox__btn kb-lightbox__btn--next" aria-label="Следваща снимка" data-kb-lb-next><i class="fa fa-chevron-right" aria-hidden="true"></i></button>
+    </dialog>
 
-
-    <!-- My for Gallery Javascript -->
-    <script>
-        const fullImgBox = document.getElementById("fullImgBox");
-        const fullImg = document.getElementById("fullImg");
-    
-    
-        function openFullImgScreen(picturePath) {
-            fullImgBox.style.display = 'flex'; // "display: none; --> display: flex;"
-            fullImg.src = picturePath;
-        }
-    
-        function closeFullImgScreen() {
-            fullImgBox.style.display = 'none'; // "display: flex; --> display: none;"
-        }
-    
-    </script>
-
+    <!-- Page-specific JavaScript (no libraries needed on this page) -->
+    <script src="gallery-v1.js"></script>
 </body>
 
 </html>
