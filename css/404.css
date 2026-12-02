@@ -1,0 +1,239 @@
+/* =====================================================================
+   Kose Bose – 404 page block ("404" with a balloon, links, phone)
+   Taken from the 404-v1 redesign and adapted to the original Bootstrap
+   page. Everything is scoped to .kb-lost, so nothing else on the site is
+   affected. Loaded only by 404.html.
+   ===================================================================== */
+
+.kb-lost {
+    --kb-ink: #103741;
+    --kb-ink-soft: #4a5e66;
+    --kb-coral: #fe5d37;
+    --kb-coral-dark: #c7391a;
+    --kb-sun-soft: #fff3cf;
+    --kb-lilac-soft: #f3f0ff;
+    --kb-line: rgba(16, 55, 65, .14);
+    --kb-font-display: "Unbounded", "Arial Black", system-ui, sans-serif;
+
+    position: relative;
+    padding: clamp(2.5rem, 6vw, 4rem) 0 clamp(3rem, 6vw, 4.5rem);
+    background:
+        radial-gradient(circle at 8% 70%, var(--kb-sun-soft) 0 150px, transparent 151px),
+        radial-gradient(circle at 94% 22%, var(--kb-lilac-soft) 0 210px, transparent 211px),
+        #fff;
+    color: var(--kb-ink-soft);
+    overflow: hidden;
+}
+
+.kb-lost .kb-sr {
+    position: absolute !important;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
+}
+
+.kb-lost__inner {
+    text-align: center;
+}
+
+/* Big "404" – the zero is a balloon that floated away */
+.kb-lost__code {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: .06em;
+    margin: 0;
+    font-family: var(--kb-font-display);
+    font-weight: 700;
+    font-size: clamp(6rem, 24vw, 13rem);
+    line-height: 1;
+    letter-spacing: -.04em;
+    color: var(--kb-ink);
+}
+
+.kb-balloon404 {
+    position: relative;
+    display: inline-block;
+    width: .7em;
+    height: .86em;
+    margin-inline: .04em;
+    transform: translateY(-14%);
+    animation: kb-float 4.5s ease-in-out infinite alternate;
+}
+
+.kb-balloon404__body {
+    position: absolute;
+    inset: 0;
+    border-radius: 50% 50% 47% 47% / 56% 56% 44% 44%;
+    background:
+        radial-gradient(circle at 32% 28%, rgba(255, 255, 255, .55) 0 7%, transparent 8%),
+        radial-gradient(circle at 35% 30%, #ff8a6b 0, var(--kb-coral) 45%, #e2421c 100%);
+    box-shadow: inset -.04em -.05em 0 rgba(0, 0, 0, .08);
+}
+
+/* knot */
+.kb-balloon404__body::after {
+    content: "";
+    position: absolute;
+    left: 50%;
+    bottom: -.05em;
+    width: .1em;
+    height: .07em;
+    margin-left: -.05em;
+    background: #e2421c;
+    clip-path: polygon(50% 0, 100% 100%, 0 100%);
+}
+
+.kb-balloon404__string {
+    position: absolute;
+    left: 50%;
+    top: 100%;
+    width: .17em;
+    height: .5em;
+    margin-left: -.085em;
+    color: var(--kb-ink-soft);
+}
+
+@keyframes kb-float {
+    from { transform: translateY(-12%) rotate(-3deg); }
+    to   { transform: translateY(-22%) rotate(3deg); }
+}
+
+.kb-lost__title {
+    max-width: 22ch;
+    margin: clamp(2.5rem, 6vw, 3.5rem) auto 0;
+    font-family: var(--kb-font-display);
+    font-weight: 700;
+    font-size: clamp(1.5rem, 1rem + 2.2vw, 2.5rem);
+    line-height: 1.15;
+    letter-spacing: -.015em;
+    color: var(--kb-ink);
+    text-wrap: balance;
+}
+
+.kb-lost__lead {
+    max-width: 52ch;
+    margin: 1.1rem auto 0;
+    font-size: clamp(1.05rem, 1rem + .3vw, 1.2rem);
+}
+
+/* Where to go next */
+.kb-lost__links ul {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: clamp(.75rem, 2vw, 1.25rem);
+    max-width: 860px;
+    margin: 2.25rem auto 0;
+    padding: 0;
+    list-style: none;
+}
+
+.kb-go {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: .7rem;
+    padding: 1.4rem 1rem;
+    border: 2px solid var(--kb-line);
+    border-radius: 22px;
+    background: #fff;
+    color: var(--kb-ink);
+    font-weight: 600;
+    font-size: 1.05rem;
+    text-decoration: none;
+    transition: border-color .2s ease, transform .2s ease, box-shadow .2s ease;
+}
+
+.kb-go:hover,
+.kb-go:focus {
+    border-color: var(--kb-ink);
+    color: var(--kb-ink);
+    transform: translateY(-3px);
+    box-shadow: 0 10px 22px rgba(16, 55, 65, .1);
+}
+
+.kb-go:focus-visible,
+.kb-lost__phone:focus-visible {
+    outline: 3px solid var(--kb-ink);
+    outline-offset: 3px;
+}
+
+.kb-go__icon {
+    display: grid;
+    place-items: center;
+    width: 54px;
+    height: 54px;
+    border-radius: 50%;
+    font-size: 1.25rem;
+}
+
+.kb-go--coral .kb-go__icon { background: #ffe4dc; color: var(--kb-coral-dark); }
+.kb-go--sun   .kb-go__icon { background: var(--kb-sun-soft); color: #8a5a00; }
+.kb-go--mint  .kb-go__icon { background: #dcf6ef; color: #0d7562; }
+.kb-go--lilac .kb-go__icon { background: var(--kb-lilac-soft); color: #5a43d6; }
+
+.kb-lost__call {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    gap: .75rem 1rem;
+    margin: 2.25rem 0 0;
+    font-weight: 600;
+    color: var(--kb-ink);
+}
+
+/* same coral pill as the navbar phone button */
+.kb-lost__phone {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: .6rem;
+    min-height: 48px;
+    padding: .7rem 1.35rem;
+    border-radius: 999px;
+    background: var(--kb-coral-dark);
+    color: #fff;
+    font-weight: 600;
+    text-decoration: none;
+    white-space: nowrap;
+    transition: background-color .2s ease;
+}
+
+.kb-lost__phone:hover,
+.kb-lost__phone:focus {
+    background: var(--kb-ink);
+    color: #fff;
+}
+
+@media (max-width: 767.98px) {
+    .kb-lost {
+        background:
+            radial-gradient(circle at 105% 10%, var(--kb-lilac-soft) 0 110px, transparent 111px),
+            #fff;
+    }
+
+    .kb-lost__links ul {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .kb-lost__phone {
+        width: 100%;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .kb-balloon404 {
+        animation: none;
+    }
+
+    .kb-go,
+    .kb-lost__phone {
+        transition: none;
+    }
+}

@@ -9,3 +9,23 @@
   .border-bottom {
     border-bottom: 1px solid #fff;
   }
+
+  /* Clickable phone & e-mail in the footer: white like the copyright links
+     (the default coral is too low-contrast on the dark footer), coral on hover */
+  .footer a[href^="tel:"],
+  .footer a[href^="mailto:"] {
+    color: #fff;
+    text-decoration: underline;
+    text-decoration-color: rgba(255, 255, 255, .35);
+    text-underline-offset: 4px;
+    display: inline-block;
+    padding: 4px 0; /* bigger tap target on phones */
+  }
+
+  .footer a[href^="tel:"]:hover,
+  .footer a[href^="tel:"]:focus,
+  .footer a[href^="mailto:"]:hover,
+  .footer a[href^="mailto:"]:focus {
+    color: #FE5D37;
+    text-decoration-color: #FE5D37;
+  }

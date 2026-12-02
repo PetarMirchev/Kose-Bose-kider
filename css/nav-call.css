@@ -1,0 +1,115 @@
+/* =====================================================================
+   Kose Bose – phone button in the Bootstrap navbar ("088 445 3296")
+   Same look as the button in index-v1.html, adapted to the original
+   Bootstrap navbar. Loaded after style.css on every page; style.css
+   itself is not modified.
+   ===================================================================== */
+
+.navbar .kb-nav__call {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: .6rem;
+    align-self: center;
+    flex: none; /* never squeeze the button */
+    min-height: 48px;
+    margin-left: 15px;
+    padding: .7rem 1.35rem;
+    border: 2px solid transparent;
+    border-radius: 999px;
+    font-weight: 600;
+    font-size: 1rem;
+    line-height: 1.2;
+    white-space: nowrap;
+    text-decoration: none;
+    transition: background-color .2s ease, color .2s ease, transform .2s ease;
+}
+
+/* coral: darker than the brand coral so white text stays readable (AA) */
+.navbar .kb-btn--coral,
+.navbar .kb-btn--coral:visited {
+    background: #c7391a;
+    color: #fff;
+}
+
+.navbar .kb-btn--coral:hover,
+.navbar .kb-btn--coral:focus {
+    background: #103741;
+    color: #fff;
+}
+
+.navbar .kb-nav__call:active {
+    transform: translateY(1px);
+}
+
+.navbar .kb-nav__call:focus-visible {
+    outline: 3px solid #103741;
+    outline-offset: 3px;
+}
+
+/* Laptops / landscape tablets (992–1279px): the original navbar has no room
+   for the full button, so it becomes a round phone icon and the menu links
+   get slightly tighter. The number stays readable for screen readers. */
+@media (min-width: 992px) and (max-width: 1279.98px) {
+    .navbar .navbar-nav .nav-link {
+        padding-left: 10px;
+        padding-right: 10px;
+    }
+
+    .navbar .kb-nav__call {
+        width: 48px;
+        height: 48px;
+        margin-left: 8px;
+        padding: 0;
+        gap: 0;
+        font-size: 1.05rem;
+    }
+
+    .navbar .kb-nav__call-text {
+        position: absolute;
+        width: 1px;
+        height: 1px;
+        padding: 0;
+        margin: -1px;
+        overflow: hidden;
+        clip: rect(0, 0, 0, 0);
+        white-space: nowrap;
+        border: 0;
+    }
+}
+
+/* Desktop: keep each menu item on one line ("ЗА НАС" used to wrap) */
+@media (min-width: 992px) {
+    .navbar .navbar-nav .nav-link {
+        white-space: nowrap;
+    }
+}
+
+/* Narrowest desktop range: tighten the links a little more */
+@media (min-width: 992px) and (max-width: 1099.98px) {
+    .navbar .navbar-nav .nav-link {
+        padding-left: 6px;
+        padding-right: 6px;
+    }
+}
+
+/* Very first desktop widths (992–1023px) */
+@media (min-width: 992px) and (max-width: 1023.98px) {
+    .navbar .navbar-nav .nav-link {
+        padding-left: 4px;
+        padding-right: 4px;
+    }
+
+    .navbar .kb-nav__call {
+        margin-left: 4px;
+    }
+}
+
+/* Mobile / tablet: inside the collapsed menu, full width under the links */
+@media (max-width: 991.98px) {
+    .navbar .kb-nav__call {
+        display: flex;
+        width: 100%;
+        margin: 10px 0 15px;
+    }
+}

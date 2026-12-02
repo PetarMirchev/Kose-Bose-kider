@@ -44,7 +44,296 @@
 
     <!-- My Carousel Stylesheet -->
     <link href="css/footer.css" rel="stylesheet">
+    <link href="css/nav-call.css" rel="stylesheet">
 
+    <!-- Structured data (JSON-LD) -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "WebPage",
+          "@id": "https://kose-bose.eu/services.html#webpage",
+          "url": "https://kose-bose.eu/services.html",
+          "name": "Нашите Услуги | ПАРТИ АГЕНЦИЯ КОСЕ БОСЕ",
+          "description": "За вашето незабравимо събитие предлагаме DJ с апаратура, озвучаване, украса, кетъринг, маскот костюм, фокусник, машина за пяна и пушек и още. Гигантска полярна мечка. Дядо Коледа и Снежанка. Хотелска абонаментна анимация.",
+          "inLanguage": "bg-BG",
+          "isPartOf": {
+            "@id": "https://kose-bose.eu/#website"
+          },
+          "about": {
+            "@id": "https://kose-bose.eu/#business"
+          },
+          "mainEntity": {
+            "@id": "https://kose-bose.eu/services.html#catalog"
+          },
+          "breadcrumb": {
+            "@id": "https://kose-bose.eu/services.html#breadcrumb"
+          },
+          "primaryImageOfPage": {
+            "@type": "ImageObject",
+            "url": "https://kose-bose.eu/img/Santa%20Claus.jpg",
+            "width": 710,
+            "height": 521
+          }
+        },
+        {
+          "@type": "BreadcrumbList",
+          "@id": "https://kose-bose.eu/services.html#breadcrumb",
+          "itemListElement": [
+            {
+              "@type": "ListItem",
+              "position": 1,
+              "name": "Начало",
+              "item": "https://kose-bose.eu/"
+            },
+            {
+              "@type": "ListItem",
+              "position": 2,
+              "name": "Услуги",
+              "item": "https://kose-bose.eu/services.html"
+            }
+          ]
+        },
+        {
+          "@type": "OfferCatalog",
+          "@id": "https://kose-bose.eu/services.html#catalog",
+          "name": "Услуги на Парти Агенция „Косе Босе“",
+          "url": "https://kose-bose.eu/services.html",
+          "itemListElement": [
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@id": "https://kose-bose.eu/services.html#dyado-koleda"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@id": "https://kose-bose.eu/services.html#polyarna-mechka"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@id": "https://kose-bose.eu/services.html#hotelska-animatsiya"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@id": "https://kose-bose.eu/services.html#pinyata"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@id": "https://kose-bose.eu/services.html#face-painting"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@id": "https://kose-bose.eu/services.html#maskot"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@id": "https://kose-bose.eu/services.html#ukrasa"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@id": "https://kose-bose.eu/services.html#ketaring"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@id": "https://kose-bose.eu/services.html#fokusnik"
+              }
+            }
+          ]
+        },
+        {
+          "@type": "Service",
+          "@id": "https://kose-bose.eu/services.html#dyado-koleda",
+          "name": "Посещение на Дядо Коледа и Снежанка",
+          "description": "Посещения на Дядо Коледа, предназначени да създадат незабравими коледни спомени за деца от всички възрасти. Възможност Дядо Коледа и Снежанка да бъдат заедно на партито.",
+          "url": "https://kose-bose.eu/services.html",
+          "image": "https://kose-bose.eu/img/Santa%20Claus.jpg",
+          "provider": {
+            "@id": "https://kose-bose.eu/#business"
+          }
+        },
+        {
+          "@type": "Service",
+          "@id": "https://kose-bose.eu/services.html#polyarna-mechka",
+          "name": "Посещение на Гигантска Полярна Мечка",
+          "description": "Изненада с Гигантска Полярна Мечка за рожден ден, годишнина или друг специален ден.",
+          "url": "https://kose-bose.eu/services.html",
+          "image": "https://kose-bose.eu/img/polar%20bear.jpg",
+          "provider": {
+            "@id": "https://kose-bose.eu/#business"
+          }
+        },
+        {
+          "@type": "Service",
+          "@id": "https://kose-bose.eu/services.html#hotelska-animatsiya",
+          "name": "Хотелска абонаментна анимация",
+          "description": "Анимационни програми за хотели, създадени от екип от аниматори, които помагат за привличането и задържането на гости.",
+          "url": "https://kose-bose.eu/services.html",
+          "image": "https://kose-bose.eu/img/kid-hotel-1.jpg",
+          "audience": {
+            "@type": "BusinessAudience",
+            "name": "Хотели"
+          },
+          "provider": {
+            "@id": "https://kose-bose.eu/#business"
+          }
+        },
+        {
+          "@type": "Service",
+          "@id": "https://kose-bose.eu/services.html#pinyata",
+          "name": "Изработване на пинята",
+          "description": "Изработка на пинята, съобразена с тематиката на партито и напълнена с бонбони, лакомства или играчки.",
+          "url": "https://kose-bose.eu/services.html",
+          "image": "https://kose-bose.eu/img/IMG-Pinata.jpg",
+          "provider": {
+            "@id": "https://kose-bose.eu/#business"
+          }
+        },
+        {
+          "@type": "Service",
+          "@id": "https://kose-bose.eu/services.html#face-painting",
+          "name": "Face painting (рисунки по лицата)",
+          "description": "Професионално рисуване на цветни и въображаеми дизайни по лицата на деца и възрастни.",
+          "url": "https://kose-bose.eu/services.html",
+          "image": "https://kose-bose.eu/img/FacePainting.jpg",
+          "provider": {
+            "@id": "https://kose-bose.eu/#business"
+          }
+        },
+        {
+          "@type": "Service",
+          "@id": "https://kose-bose.eu/services.html#maskot",
+          "name": "Изненада с маскот костюм",
+          "description": "Парти изненада с маскот костюм на любимия герой или талисман.",
+          "url": "https://kose-bose.eu/services.html",
+          "image": "https://kose-bose.eu/img/Mascot-Costume-1.jpg",
+          "provider": {
+            "@id": "https://kose-bose.eu/#business"
+          }
+        },
+        {
+          "@type": "Service",
+          "@id": "https://kose-bose.eu/services.html#ukrasa",
+          "name": "Празнична украса",
+          "description": "Тематична празнична декорация от цветя, балони, арки от балони и други аксесоари, съобразена с вида на партито.",
+          "url": "https://kose-bose.eu/services.html",
+          "image": "https://kose-bose.eu/img/IMG-Decoration.jpg",
+          "provider": {
+            "@id": "https://kose-bose.eu/#business"
+          }
+        },
+        {
+          "@type": "Service",
+          "@id": "https://kose-bose.eu/services.html#ketaring",
+          "name": "Кетъринг за празници",
+          "description": "Кетъринг за събития – предястия, основни ястия и десерти за празничната трапеза.",
+          "url": "https://kose-bose.eu/services.html",
+          "image": "https://kose-bose.eu/img/catering-1.jpg",
+          "provider": {
+            "@id": "https://kose-bose.eu/#business"
+          }
+        },
+        {
+          "@type": "Service",
+          "@id": "https://kose-bose.eu/services.html#fokusnik",
+          "name": "Фокусник",
+          "description": "Магически изпълнения на професионален фокусник за публика от всички възрасти.",
+          "url": "https://kose-bose.eu/services.html",
+          "image": "https://kose-bose.eu/img/Magician-with-a-wand.jpg",
+          "provider": {
+            "@id": "https://kose-bose.eu/#business"
+          }
+        },
+        {
+          "@type": "LocalBusiness",
+          "@id": "https://kose-bose.eu/#business",
+          "name": "Парти Агенция „Косе Босе“",
+          "alternateName": [
+            "Косе Босе",
+            "Kose Bose",
+            "Party Agency Kose Bose"
+          ],
+          "url": "https://kose-bose.eu/",
+          "image": "https://kose-bose.eu/img/carousel-3.jpg",
+          "telephone": "+359884453296",
+          "email": "kose_bose_2021@abv.bg",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "кв. Кършияка, ул. Иван Рилски 54",
+            "addressLocality": "Пловдив",
+            "addressRegion": "Пловдив",
+            "addressCountry": "BG"
+          },
+          "areaServed": [
+            {
+              "@type": "City",
+              "name": "Пловдив"
+            },
+            {
+              "@type": "City",
+              "name": "Кърджали"
+            },
+            {
+              "@type": "City",
+              "name": "Стара Загора"
+            },
+            {
+              "@type": "City",
+              "name": "Свиленград"
+            },
+            {
+              "@type": "City",
+              "name": "Харманли"
+            },
+            {
+              "@type": "City",
+              "name": "Момчилград"
+            },
+            {
+              "@type": "City",
+              "name": "Димитровград"
+            },
+            {
+              "@type": "City",
+              "name": "Хасково"
+            }
+          ],
+          "sameAs": [
+            "https://www.facebook.com/partykosebose"
+          ],
+          "hasOfferCatalog": {
+            "@id": "https://kose-bose.eu/services.html#catalog"
+          }
+        },
+        {
+          "@type": "WebSite",
+          "@id": "https://kose-bose.eu/#website",
+          "url": "https://kose-bose.eu/",
+          "name": "ПАРТИ АГЕНЦИЯ КОСЕ БОСЕ",
+          "inLanguage": "bg-BG",
+          "publisher": {
+            "@id": "https://kose-bose.eu/#business"
+          }
+        }
+      ]
+    }
+    </script>
 </head>
 
 <body>
@@ -61,7 +350,7 @@
         <!-- Navbar Start -->
         <nav class="navbar navbar-expand-lg bg-white navbar-light sticky-top px-4 px-lg-5 py-lg-0">
             <a href="/" class="navbar-brand">
-                <h1 class="m-0 text-primary">Парти Агенция "Косе Босе"</h1>
+                <h1 class="m-0 text-primary">Парти Агенция „Косе Босе“</h1>
             </a>
             <button type="button" class="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#navbarCollapse">
                 <span class="navbar-toggler-icon"></span>
@@ -73,6 +362,9 @@
                     <a href="services.html" class="nav-item nav-link active">УСЛУГИ</a>
                     <a href="gallery.html" class="nav-item nav-link">ГАЛЕРИЯ</a>
                     <a href="contact.html" class="nav-item nav-link">КОНТАКТИ</a>
+                    <a href="tel:+359884453296" class="kb-btn kb-btn--coral kb-nav__call" title="088 445 3296">
+                        <i class="fa fa-phone-alt" aria-hidden="true"></i><span class="kb-nav__call-text">088 445 3296</span>
+                    </a>
                     <!-- <div class="nav-item dropdown">
                         <a href="#" class="nav-link dropdown-toggle" data-bs-toggle="dropdown">Pages</a>
                         <div class="dropdown-menu rounded-0 rounded-bottom border-0 shadow-sm m-0">
@@ -106,7 +398,7 @@
                     <div class="row g-0">
                         <div class="col-lg-6 wow fadeIn" data-wow-delay="0.1s" style="min-height: 400px;">
                             <div class="position-relative h-100">
-                                <img class="position-absolute w-100 h-100 rounded" src="img/Santa Claus.jpg" alt="Santa Claus and Snow White Service - Kose Bose" style="object-fit: cover;">
+                                <img class="position-absolute w-100 h-100 rounded" src="img/Santa Claus.jpg" alt="Дядо Коледа и Снежанка с деца на коледно парти" style="object-fit: cover;">
                             </div>
                         </div>
                         <div class="col-lg-6 wow fadeIn" data-wow-delay="0.5s">
@@ -133,13 +425,13 @@
                         <div class="row g-0">
                             <div class="col-lg-6 wow fadeIn" data-wow-delay="0.1s" style="min-height: 400px;">
                                 <div class="position-relative h-100">
-                                    <img class="position-absolute w-100 h-100 rounded" src="img/polar bear.jpg" alt="Giant Polar Bear Service - Kose Bose" style="object-fit: cover;">
+                                    <img class="position-absolute w-100 h-100 rounded" src="img/polar bear.jpg" alt="Гигантска полярна мечка – аниматор в костюм на открито" style="object-fit: cover;">
                                 </div>
                             </div>
                             <div class="col-lg-6 wow fadeIn" data-wow-delay="0.5s">
                                 <div class="h-100 d-flex flex-column justify-content-center p-5">
                                     <h1 class="mb-4">Посещения на Гигантска Полярна Мечка</h1>
-                                    <p class="mb-4">Създайте незабравими спомени със стоплящото сърцето посещение на Гигантска Полярна Mечка. Уникална изненада, която ще разтопи сърцата на малки и големи е готова да донесе радост и смях на всеки повод!
+                                    <p class="mb-4">Създайте незабравими спомени със стоплящото сърцето посещение на Гигантска Полярна Мечка. Уникална изненада, която ще разтопи сърцата на малки и големи, е готова да донесе радост и смях на всеки повод!
                                     </p>
                                     <p class="mb-4">Независимо дали става въпрос за рожден ден, годишнина или просто специален ден, нашата изненада Гигантска Полярна Мечка със сигурност ще го направи незабравим.</p>                                    
                                 </div>
@@ -157,7 +449,7 @@
                         <div class="row g-0">
                             <div class="col-lg-6 wow fadeIn" data-wow-delay="0.1s" style="min-height: 400px;">
                                 <div class="position-relative h-100">
-                                    <img class="position-absolute w-100 h-100 rounded" src="img/kid-hotel-1.jpg" alt="Hotel Subscription Animation - Kose Bose" style="object-fit: cover;">
+                                    <img class="position-absolute w-100 h-100 rounded" src="img/kid-hotel-1.jpg" alt="Детска анимация в хотел – игри с цветен парашут" style="object-fit: cover;">
                                 </div>
                             </div>
                             <div class="col-lg-6 wow fadeIn" data-wow-delay="0.5s">
@@ -169,7 +461,7 @@
                                         Ние сме творческа агенция, специализирана в създаването на завладяващи анимации за хотели. 
                                         Разбираме уникалните предизвикателства пред привличането и задържането на клиенти в 
                                         конкурентната хотелиерска индустрия. Нашият екип от талантливи аниматори, дизайнери 
-                                        и разказвачи ще вдъхнат живот на вашата програма с увлекателни визуални ефекти 
+                                        и разказвачи ще вдъхне живот на вашата програма с увлекателни визуални ефекти 
                                         и убедителни разкази.
                                     </p>
                                     <div class="col-12">
@@ -197,13 +489,13 @@
                         <div class="row g-0">
                             <div class="col-lg-6 wow fadeIn" data-wow-delay="0.1s" style="min-height: 400px;">
                                 <div class="position-relative h-100">
-                                    <img class="position-absolute w-100 h-100 rounded" src="img/IMG-Pinata.jpg" alt="Piñata Making Service - Kose Bose" style="object-fit: cover;">
+                                    <img class="position-absolute w-100 h-100 rounded" src="img/IMG-Pinata.jpg" alt="Ръчно изработена кръгла пинята, украсена по темата на партито" style="object-fit: cover;">
                                 </div>
                             </div>
                             <div class="col-lg-6 wow fadeIn" data-wow-delay="0.5s">
                                 <div class="h-100 d-flex flex-column justify-content-center p-5">
                                     <h1 class="mb-4">Специално изработване на Пинята</h1>
-                                    <p class="mb-4">Направете своя празник още по-специален с нашата услуга за изработка на пинята съобразена с вашата тематика на партито. Пинятата представлява многоцветен контейнер, чиято вътрешност се пълни с разнообразни бонбони, хранителни продукти или играчки. Окачва се на въже от дърво, таван да виси. Целта е да бъде счупена с пръчка от човек, чиито очи са вързани, и да се съберат бонбоните или другите пълнежи от вътршността на пинятата.
+                                    <p class="mb-4">Направете своя празник още по-специален с нашата услуга за изработка на пинята, съобразена с вашата тематика на партито. Пинятата представлява многоцветен контейнер, чиято вътрешност се пълни с разнообразни бонбони, хранителни продукти или играчки. Окачва се на въже, вързано за дърво или таван. Целта е да бъде счупена с пръчка от човек, чиито очи са вързани, и да се съберат бонбоните или другите пълнежи от вътрешността на пинятата.
                                     </p>
                                     <p class="mb-4">Тя добавя този персонализиран щрих към рождените дни и специални събития.</p>                                    
                                 </div>
@@ -223,14 +515,14 @@
                         <div class="row g-0">
                             <div class="col-lg-6 wow fadeIn" data-wow-delay="0.1s" style="min-height: 400px;">
                                 <div class="position-relative h-100">
-                                    <img class="position-absolute w-100 h-100 rounded" src="img/FacePainting.jpg" alt="Face Painting Services - Kose Bose" style="object-fit: cover;">
+                                    <img class="position-absolute w-100 h-100 rounded" src="img/FacePainting.jpg" alt="Дете с рисунка на коте по лицето" style="object-fit: cover;">
                                 </div>
                             </div>
                             <div class="col-lg-6 wow fadeIn" data-wow-delay="0.5s">
                                 <div class="h-100 d-flex flex-column justify-content-center p-5">
                                     <h1 class="mb-4">Face Painting (Рисунки по лицата)</h1>
                                     <p class="mb-4">
-                                        Превърнете вашето събитие в оживен и закачлив празник с нашите професионални услуги за рисуване на лица. В Парти Агенция "Косе Босе" нашите талантливи художници са специализирани в създаването на цветни и въображаеми дизайни, които носят усмивки както на деца, така и на възрастни.
+                                        Превърнете вашето събитие в оживен и закачлив празник с нашите професионални услуги за рисуване на лица. В Парти Агенция „Косе Босе“ нашите талантливи художници са специализирани в създаването на цветни и въображаеми дизайни, които носят усмивки както на деца, така и на възрастни.
                                     </p>                                   
                                 </div>
                             </div>
@@ -250,7 +542,7 @@
                             <div class="row g-0">
                                 <div class="col-lg-6 wow fadeIn" data-wow-delay="0.1s" style="min-height: 400px;">
                                     <div class="position-relative h-100">
-                                        <img class="position-absolute w-100 h-100 rounded" src="img/Mascot-Costume-1.jpg" alt="Mascot Costume | Bring Fun to Your Event - Kose Bose" style="object-fit: cover;">
+                                        <img class="position-absolute w-100 h-100 rounded" src="img/Mascot-Costume-1.jpg" alt="Аниматор в маскот костюм на елен играе с деца" style="object-fit: cover;">
                                     </div>
                                 </div>
                                 <div class="col-lg-6 wow fadeIn" data-wow-delay="0.5s">
@@ -259,7 +551,7 @@
                                         <p class="mb-4">Внесете забавление в събитието си с нашите игриви герои. 
                                             Специална парти изненада за вашия любим човек с Маскот Костюм на любимия му герой или талисман.
                                         </p>
-                                        <p class="mb-4">Нека радостта се разгърне с нас парти агенция "Косе Босе"</p>
+                                        <p class="mb-4">Нека радостта се разгърне с нас – Парти Агенция „Косе Босе“!</p>
                                     </div>
                                 </div>
                             </div>
@@ -277,7 +569,7 @@
                         <div class="row g-0">
                             <div class="col-lg-6 wow fadeIn" data-wow-delay="0.1s" style="min-height: 400px;">
                                 <div class="position-relative h-100">
-                                    <img class="position-absolute w-100 h-100 rounded" src="img/IMG-Decoration.jpg" alt="Decoration Services - Kose Bose" style="object-fit: cover;">
+                                    <img class="position-absolute w-100 h-100 rounded" src="img/IMG-Decoration.jpg" alt="Украса с колона от пастелни балони и балонени цифри" style="object-fit: cover;">
                                 </div>
                             </div>
                             <div class="col-lg-6 wow fadeIn" data-wow-delay="0.5s">
@@ -304,7 +596,7 @@
                                 <div class="row g-0">
                                     <div class="col-lg-6 wow fadeIn" data-wow-delay="0.1s" style="min-height: 400px;">
                                         <div class="position-relative h-100">
-                                            <img class="position-absolute w-100 h-100 rounded" src="img/catering-1.jpg" alt="Event Catering Services - Kose Bose" style="object-fit: cover;">
+                                            <img class="position-absolute w-100 h-100 rounded" src="img/catering-1.jpg" alt="Подредена празнична маса с цветя, чаши и прибори" style="object-fit: cover;">
                                         </div>
                                     </div>
                                     <div class="col-lg-6 wow fadeIn" data-wow-delay="0.5s">
@@ -313,8 +605,8 @@
                                             <p class="mb-4">
                                                 Ние от агенция „Косе Босе“ вярваме, че страхотната храна подобрява всеки празник. 
                                                 Нашите услуги за кетъринг за събития са предназначени да зарадват вашите гости с кулинарно изживяване, което надхвърля очакванията. 
-                                                От внимателно изработени предястия до разкошни основни ястия и възхитителни десерти гарантират, че вашето събитие е не само запомнящо се, но и вкусно.
-                                                Нека Ви помогнем за вашата празнична трапеза да бъде подготвена.
+                                                От внимателно изработени предястия до разкошни основни ястия и възхитителни десерти – гарантираме, че вашето събитие е не само запомнящо се, но и вкусно.
+                                                Нека Ви помогнем да подготвите вашата празнична трапеза.
                                             </p>                                           
                                         </div>
                                     </div>
@@ -332,7 +624,7 @@
                                     <div class="row g-0">
                                         <div class="col-lg-6 wow fadeIn" data-wow-delay="0.1s" style="min-height: 400px;">
                                             <div class="position-relative h-100">
-                                                <img class="position-absolute w-100 h-100 rounded" src="img/Magician-with-a-wand.jpg" alt="Magician Entertainment Services - Kose Bose" style="object-fit: cover;">
+                                                <img class="position-absolute w-100 h-100 rounded" src="img/Magician-with-a-wand.jpg" alt="Силует на фокусник с магическа пръчка на осветена сцена" style="object-fit: cover;">
                                             </div>
                                         </div>
                                         <div class="col-lg-6 wow fadeIn" data-wow-delay="0.5s">
@@ -362,9 +654,9 @@
               <div class="row g-5 justify-content-center">
                 <div class="col-lg-12 col-md-6">
                   <h3 class="text-white mb-4">Нашите Контакти:</h3>
-                  <p class="mb-2"><i class="fa fa-map-marker-alt me-3"></i>кв. Кършияка, ул. Иван Рилски 54, Plovdiv, Bulgaria</p>
-                  <p class="mb-2"><i class="fa fa-phone-alt me-3"></i>088 445 3296</p>
-                  <p class="mb-2"><i class="fa fa-envelope me-3"></i>kose_bose_2021@abv.bg</p>
+                  <p class="mb-2"><i class="fa fa-map-marker-alt me-3"></i>кв. Кършияка, ул. Иван Рилски 54, Пловдив, България</p>
+                  <p class="mb-2"><i class="fa fa-phone-alt me-3"></i><a href="tel:+359884453296">088 445 3296</a></p>
+                  <p class="mb-2"><i class="fa fa-envelope me-3"></i><a href="mailto:kose_bose_2021@abv.bg">kose_bose_2021@abv.bg</a></p>
                   <div class="d-flex justify-content-center pt-2">
                     <a class="btn btn-outline-light btn-social" href="https://www.facebook.com/partykosebose" target="_blank" rel="nofollow"><i class="fab fa-facebook-f"></i></a>
                     <!-- <a class="btn btn-outline-light btn-social" href=""><i class="fab fa-twitter"></i></a>
@@ -378,7 +670,7 @@
               <div class="copyright">
                 <div class="row">
                   <div class="col-md-12 text-center mb-md-0">
-                    &copy; <a class="border-bottom" href="/">Косе Босе</a>, All Right Reserved. 
+                    &copy; <a class="border-bottom" href="/">Косе Босе</a>, All Rights Reserved. 
                     Created By <a class="border-bottom" href="https://github.com/PetarMirchev" rel="nofollow">Petar Mirchev</a>
                   </div>
                 </div>
