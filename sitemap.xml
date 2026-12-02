@@ -36,49 +36,10 @@
     <lastmod>2026-12-01</lastmod>
   </url>
 
-  <!-- Галерия: 13-те снимки в пълен размер -->
+  <!-- Галерия -->
   <url>
     <loc>https://kose-bose.eu/gallery.html</loc>
     <lastmod>2026-12-01</lastmod>
-    <image:image>
-      <image:loc>https://kose-bose.eu/img/gallery-2.jpg</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://kose-bose.eu/img/gallery-3.jpg</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://kose-bose.eu/img/gallery-4.jpg</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://kose-bose.eu/img/gallery-7.jpg</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://kose-bose.eu/img/gallery-8.jpg</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://kose-bose.eu/img/gallery-11.jpg</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://kose-bose.eu/img/gallery-14.jpg</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://kose-bose.eu/img/gallery-16.jpg</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://kose-bose.eu/img/gallery-17.jpg</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://kose-bose.eu/img/gallery-18.jpg</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://kose-bose.eu/img/gallery-19.jpg</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://kose-bose.eu/img/gallery-20.jpg</image:loc>
-    </image:image>
-    <image:image>
-      <image:loc>https://kose-bose.eu/img/gallery-21.jpg</image:loc>
-    </image:image>
   </url>
 
   <!-- Контакти -->
