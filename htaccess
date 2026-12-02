@@ -3,3 +3,22 @@ RewriteCond %{HTTP_HOST} ^(www\.)?kose-bose\.eu$
 RewriteRule (.*) https://kose-bose.eu/$1 [R=301,L]
 ErrorDocument 403 /404.html
 ErrorDocument 404 /404.html
+
+
+
+/***********************************************************************/
+NEW version:
+/*******************************************************************************/
+
+RewriteEngine On
+
+# http → https и www → без www
+RewriteCond %{HTTPS} off [OR]
+RewriteCond %{HTTP_HOST} ^www\. [NC]
+RewriteRule ^(.*)$ https://kose-bose.eu/$1 [R=301,L]
+
+# XML да се връща с правилния тип
+AddType application/xml .xml
+
+ErrorDocument 403 /404.html
+ErrorDocument 404 /404.html
