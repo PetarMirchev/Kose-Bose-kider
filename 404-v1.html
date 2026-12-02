@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="bg">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Страницата не е намерена (404) | ПАРТИ АГЕНЦИЯ КОСЕ БОСЕ</title>
+    <meta name="description" content="Страницата, която търсите, не съществува. Продължете към началната страница, услугите, галерията или контактите на Парти Агенция „Косе Босе“.">
+    <!-- Error page: keep it out of search results -->
+    <meta name="robots" content="noindex, follow">
+    <meta name="theme-color" content="#103741">
+
+    <!-- All paths start with "/": this page is served for missing URLs at any depth (see .htaccess) -->
+    <link type="image/png" sizes="16x16" rel="icon" href="/icons8-party-16.png">
+    <link type="image/png" sizes="32x32" rel="icon" href="/icons8-party-32.png">
+    <link rel="apple-touch-icon" href="/icons8-party-96.png">
+
+    <!-- Google Web Fonts (both families include Cyrillic) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&family=Unbounded:wght@500;700&display=swap" rel="stylesheet">
+
+    <!-- Icon font (same version the site already uses) -->
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.10.0/css/all.min.css" rel="stylesheet">
+
+    <!-- Page-specific styles -->
+    <link href="/404-v1.css" rel="stylesheet">
+</head>
+
+<body class="kb-v1">
+    <a class="kb-skip" href="#kb-main">Към съдържанието</a>
+
+    <!-- Header -->
+    <header class="kb-header" data-kb-header>
+        <div class="kb-wrap kb-header__inner">
+            <a href="/" class="kb-brand" aria-label="Парти Агенция „Косе Босе“ – начало">
+                <span class="kb-brand__name">Косе Босе</span>
+                <span class="kb-brand__tag">Парти агенция</span>
+            </a>
+
+            <button type="button" class="kb-menu-btn" aria-controls="kb-nav" aria-expanded="false" data-kb-menu-btn>
+                <span class="kb-menu-btn__bars" aria-hidden="true"></span>
+                <span class="kb-sr">Меню</span>
+            </button>
+
+            <nav class="kb-nav" id="kb-nav" aria-label="Основно меню" data-kb-nav>
+                <ul class="kb-nav__list">
+                    <li><a href="/" class="kb-nav__link">Начало</a></li>
+                    <li><a href="/about.html" class="kb-nav__link">За нас</a></li>
+                    <li><a href="/services.html" class="kb-nav__link">Услуги</a></li>
+                    <li><a href="/gallery.html" class="kb-nav__link">Галерия</a></li>
+                    <li><a href="/contact.html" class="kb-nav__link">Контакти</a></li>
+                </ul>
+                <a href="tel:+359884453296" class="kb-btn kb-btn--coral kb-nav__call">
+                    <i class="fa fa-phone-alt" aria-hidden="true"></i>088 445 3296
+                </a>
+            </nav>
+        </div>
+    </header>
+
+    <main id="kb-main">
+
+        <section class="kb-lost" aria-labelledby="kb-lost-title">
+            <div class="kb-bunting" aria-hidden="true"></div>
+            <div class="kb-wrap kb-lost__inner">
+
+                <!-- "404" with the zero as a balloon that floated away -->
+                <p class="kb-lost__code" aria-hidden="true">
+                    <span>4</span>
+                    <span class="kb-balloon404">
+                        <span class="kb-balloon404__body"></span>
+                        <svg class="kb-balloon404__string" viewBox="0 0 40 120" focusable="false">
+                            <path d="M20 0 C 6 30, 34 50, 20 80 S 10 110, 22 120" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/>
+                        </svg>
+                    </span>
+                    <span>4</span>
+                </p>
+
+                <h1 class="kb-lost__title" id="kb-lost-title">
+                    <span class="kb-sr">Грешка 404: </span>Тази страница отлетя като балон
+                </h1>
+                <p class="kb-lost__lead">Страницата, която търсите, не съществува или е преместена. Проверете адреса или продължете оттук:</p>
+
+                <nav class="kb-lost__links" aria-label="Къде да продължите">
+                    <ul>
+                        <li>
+                            <a href="/" class="kb-go kb-go--coral">
+                                <span class="kb-go__icon" aria-hidden="true"><i class="fa fa-home"></i></span>
+                                <span class="kb-go__name">Начало</span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="/services.html" class="kb-go kb-go--sun">
+                                <span class="kb-go__icon" aria-hidden="true"><i class="fa fa-birthday-cake"></i></span>
+                                <span class="kb-go__name">Услуги</span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="/gallery.html" class="kb-go kb-go--mint">
+                                <span class="kb-go__icon" aria-hidden="true"><i class="fa fa-images"></i></span>
+                                <span class="kb-go__name">Галерия</span>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="/contact.html" class="kb-go kb-go--lilac">
+                                <span class="kb-go__icon" aria-hidden="true"><i class="fa fa-envelope-open"></i></span>
+                                <span class="kb-go__name">Контакти</span>
+                            </a>
+                        </li>
+                    </ul>
+                </nav>
+
+                <p class="kb-lost__call">
+                    Търсите нещо конкретно? Обадете ни се:
+                    <a href="tel:+359884453296" class="kb-btn kb-btn--coral">
+                        <i class="fa fa-phone-alt" aria-hidden="true"></i>088 445 3296
+                    </a>
+                </p>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="kb-footer">
+        <div class="kb-wrap kb-footer__grid">
+            <div class="kb-footer__brand">
+                <p class="kb-brand__name kb-brand__name--light">Косе Босе</p>
+                <p class="kb-footer__text">Парти агенция за детски партита, аниматори и празнична организация.</p>
+            </div>
+
+            <div>
+                <h2 class="kb-footer__title">Нашите контакти</h2>
+                <ul class="kb-footer__list">
+                    <li><i class="fa fa-map-marker-alt" aria-hidden="true"></i><span>кв. Кършияка, ул. Иван Рилски 54, Пловдив, България</span></li>
+                    <li><i class="fa fa-phone-alt" aria-hidden="true"></i><a href="tel:+359884453296">088 445 3296</a></li>
+                    <li><i class="fa fa-envelope" aria-hidden="true"></i><a href="mailto:kose_bose_2021@abv.bg">kose_bose_2021@abv.bg</a></li>
+                </ul>
+                <a class="kb-social" href="https://www.facebook.com/partykosebose" target="_blank" rel="nofollow noopener" aria-label="Facebook (отваря се в нов прозорец)"><i class="fab fa-facebook-f" aria-hidden="true"></i></a>
+            </div>
+
+            <nav aria-label="Меню в долната част">
+                <h2 class="kb-footer__title">Страници</h2>
+                <ul class="kb-footer__list kb-footer__list--links">
+                    <li><a href="/">Начало</a></li>
+                    <li><a href="/about.html">За нас</a></li>
+                    <li><a href="/services.html">Услуги</a></li>
+                    <li><a href="/gallery.html">Галерия</a></li>
+                    <li><a href="/contact.html">Контакти</a></li>
+                </ul>
+            </nav>
+        </div>
+
+        <div class="kb-wrap kb-footer__copy">
+            <p>&copy; <a href="/">Косе Босе</a>, All Right Reserved. Created By <a href="https://github.com/PetarMirchev" rel="nofollow">Petar Mirchev</a></p>
+        </div>
+    </footer>
+
+    <!-- Mobile quick actions -->
+    <div class="kb-quickbar" aria-label="Бърз контакт" role="region">
+        <a href="tel:+359884453296" class="kb-quickbar__btn kb-quickbar__btn--call"><i class="fa fa-phone-alt" aria-hidden="true"></i>Обадете се</a>
+        <a href="mailto:kose_bose_2021@abv.bg" class="kb-quickbar__btn"><i class="fa fa-envelope" aria-hidden="true"></i>Пишете ни</a>
+    </div>
+
+    <!-- Page-specific JavaScript (no libraries needed on this page) -->
+    <script src="/404-v1.js"></script>
+</body>
+
+</html>
